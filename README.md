@@ -9,3 +9,6 @@ Technologies and stackBackend framework: Spring Boot 3.xPersistence: Hibernate (
 
 
 PrerequisitesJava 17 or higherMaven 3.6+IDE (e.g., IntelliJ IDEA, Eclipse) with Spring Boot supportOptional: Docker for database setup
+
+Due to problems with the weight of the file, a link to Drive is attached here to download the file
+https://drive.google.com/file/d/1YtqXHSdJ2tcJ31HN5wMYUujplZdoMHBI/view?usp=sharing
